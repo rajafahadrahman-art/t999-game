@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="About RC777 Game informational guide banner">
+  <defs>
+    <linearGradient id="abg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06101f"/>
+      <stop offset="100%" stop-color="#0c1e3a"/>
+    </linearGradient>
+    <linearGradient id="agold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d76e"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#abg)"/>
+  <circle cx="1000" cy="180" r="140" fill="#2ee67a" opacity="0.06"/>
+  <!-- Info emblem -->
+  <g transform="translate(920,90)">
+    <circle cx="80" cy="90" r="70" fill="#0a1628" stroke="#d4af37" stroke-width="3"/>
+    <text x="80" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="700" fill="url(#agold)">i</text>
+    <text x="80" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#2ee67a">ABOUT</text>
+  </g>
+  <text x="72" y="150" font-family="Georgia, serif" font-size="42" font-weight="700" fill="url(#agold)">About RC777 Game</text>
+  <text x="72" y="200" font-family="Arial, sans-serif" font-size="22" fill="#ffffff">Informational Guide for Pakistan</text>
+  <text x="72" y="245" font-family="Arial, sans-serif" font-size="15" fill="#a8c5b0">Who we are · Our purpose · Responsible gaming</text>
+</svg>
