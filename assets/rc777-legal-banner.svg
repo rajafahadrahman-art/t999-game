@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="RC777 Game legal information banner">
+  <defs>
+    <linearGradient id="legbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06101f"/>
+      <stop offset="100%" stop-color="#0c1e3a"/>
+    </linearGradient>
+    <linearGradient id="leggold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d76e"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#legbg)"/>
+  <!-- Document / shield -->
+  <g transform="translate(920,60)">
+    <path d="M80 20 L140 40 L140 120 Q140 160 80 190 Q20 160 20 120 L20 40 Z"
+          fill="#0a1628" stroke="#d4af37" stroke-width="2.5"/>
+    <path d="M60 100 L75 115 L105 80" stroke="#2ee67a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="72" y="140" font-family="Georgia, serif" font-size="40" font-weight="700" fill="url(#leggold)">Legal Information</text>
+  <text x="72" y="190" font-family="Arial, sans-serif" font-size="20" fill="#ffffff">Policies · Terms · Responsible Use</text>
+  <text x="72" y="235" font-family="Arial, sans-serif" font-size="15" fill="#a8c5b0">18+ only · Informational guide · No earning guarantees</text>
+</svg>

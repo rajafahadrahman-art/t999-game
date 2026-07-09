@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Contact RC777 Game support banner">
+  <defs>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06101f"/>
+      <stop offset="100%" stop-color="#0a2418"/>
+    </linearGradient>
+    <linearGradient id="cgold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d76e"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#cbg)"/>
+  <!-- Message / contact visual -->
+  <g transform="translate(880,80)">
+    <rect x="20" y="40" width="200" height="140" rx="16" fill="#0a1628" stroke="#d4af37" stroke-width="2.5"/>
+    <path d="M20 40 L120 120 L220 40" stroke="#2ee67a" stroke-width="2.5" fill="none"/>
+    <circle cx="120" cy="200" r="24" fill="#0f2438" stroke="#2ee67a" stroke-width="2"/>
+    <path d="M112 200 L118 206 L132 192" stroke="#2ee67a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="72" y="150" font-family="Georgia, serif" font-size="42" font-weight="700" fill="url(#cgold)">Contact Us</text>
+  <text x="72" y="200" font-family="Arial, sans-serif" font-size="22" fill="#ffffff">Questions About This Guide</text>
+  <text x="72" y="245" font-family="Arial, sans-serif" font-size="15" fill="#a8c5b0">Reach out for feedback and content queries</text>
+</svg>
