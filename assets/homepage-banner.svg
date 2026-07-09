@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="RC777 Game Pakistan">
+  <defs>
+    <linearGradient id="hbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06140C"/>
+      <stop offset="45%" stop-color="#0B3D22"/>
+      <stop offset="100%" stop-color="#0A0A0A"/>
+    </linearGradient>
+    <linearGradient id="hbGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5D76E"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+    <linearGradient id="hbPhone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A1A1A"/>
+      <stop offset="100%" stop-color="#111"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#hbBg)"/>
+  <circle cx="180" cy="80" r="90" fill="#1FAF5B" opacity="0.12"/>
+  <circle cx="980" cy="340" r="120" fill="#D4AF37" opacity="0.1"/>
+  <ellipse cx="600" cy="420" rx="520" ry="70" fill="#000" opacity="0.25"/>
+
+  <!-- Phone -->
+  <rect x="820" y="55" width="170" height="310" rx="28" fill="url(#hbPhone)" stroke="#D4AF37" stroke-width="3"/>
+  <rect x="838" y="85" width="134" height="230" rx="10" fill="#0B6B35"/>
+  <rect x="870" y="330" width="70" height="8" rx="4" fill="#333"/>
+  <text x="905" y="160" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#F5D76E">RC777</text>
+  <text x="905" y="190" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#fff">Game Lobby</text>
+  <rect x="858" y="210" width="94" height="28" rx="8" fill="#D4AF37"/>
+  <text x="905" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#0A0A0A">Play</text>
+
+  <!-- Chips -->
+  <circle cx="760" cy="300" r="28" fill="#0B6B35" stroke="#F5D76E" stroke-width="3"/>
+  <text x="760" y="306" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#F5D76E">PK</text>
+  <circle cx="1020" cy="120" r="22" fill="#1A1A1A" stroke="#1FAF5B" stroke-width="3"/>
+  <text x="1020" y="125" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#1FAF5B">777</text>
+
+  <!-- Cards -->
+  <rect x="740" y="90" width="48" height="68" rx="6" fill="#fff" transform="rotate(-12 764 124)" stroke="#D4AF37"/>
+  <text x="764" y="128" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="800" fill="#0B6B35" transform="rotate(-12 764 124)">A</text>
+  <rect x="790" y="100" width="48" height="68" rx="6" fill="#111" transform="rotate(10 814 134)" stroke="#F5D76E"/>
+  <text x="814" y="138" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="800" fill="#F5D76E" transform="rotate(10 814 134)">K</text>
+
+  <!-- Shield -->
+  <path d="M160 140c0-8 40-28 50-32 10 4 50 24 50 32v48c0 28-28 48-50 58-22-10-50-30-50-58z" fill="#0B6B35" stroke="#D4AF37" stroke-width="3"/>
+  <path d="M185 175l12 12 24-28" fill="none" stroke="#F5D76E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Badges -->
+  <rect x="280" y="300" width="120" height="34" rx="17" fill="#111" stroke="#1FAF5B" stroke-width="2"/>
+  <text x="340" y="322" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1FAF5B">JazzCash Style</text>
+  <rect x="420" y="300" width="130" height="34" rx="17" fill="#111" stroke="#D4AF37" stroke-width="2"/>
+  <text x="485" y="322" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#D4AF37">Easypaisa Style</text>
+
+  <text x="80" y="170" font-family="system-ui,sans-serif" font-size="42" font-weight="800" fill="url(#hbGold)">RC777 Game Pakistan</text>
+  <text x="80" y="220" font-family="system-ui,sans-serif" font-size="20" fill="#E8F5EC">Online game platform overview for Pakistan users</text>
+  <text x="80" y="260" font-family="system-ui,sans-serif" font-size="16" fill="#A8D5B8">Mobile access · Local payments · Account dashboard</text>
+</svg>

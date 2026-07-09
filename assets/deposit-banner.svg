@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="RC777 Deposit Guide Pakistan">
+  <defs>
+    <linearGradient id="depBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0A0A"/>
+      <stop offset="40%" stop-color="#0B3D22"/>
+      <stop offset="100%" stop-color="#06140C"/>
+    </linearGradient>
+    <linearGradient id="depGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5D76E"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#depBg)"/>
+  <circle cx="1100" cy="100" r="110" fill="#D4AF37" opacity="0.08"/>
+  <circle cx="100" cy="340" r="90" fill="#1FAF5B" opacity="0.1"/>
+
+  <!-- Wallet card -->
+  <rect x="820" y="90" width="280" height="180" rx="18" fill="#121212" stroke="#D4AF37" stroke-width="2.5"/>
+  <text x="960" y="130" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="800" fill="#F5D76E">Wallet Panel</text>
+  <rect x="850" y="150" width="100" height="70" rx="12" fill="#0B6B35"/>
+  <text x="900" y="180" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#fff">Deposit</text>
+  <text x="900" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#A8D5B8">Add funds</text>
+  <rect x="970" y="150" width="100" height="70" rx="12" fill="#1A1A1A" stroke="#D4AF37"/>
+  <text x="1020" y="180" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#D4AF37">Withdraw</text>
+  <text x="1020" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#A8A070">Cash out</text>
+
+  <!-- Phone -->
+  <rect x="700" y="160" width="95" height="170" rx="16" fill="#111" stroke="#1FAF5B" stroke-width="2"/>
+  <rect x="712" y="178" width="71" height="120" rx="6" fill="#0B6B35"/>
+  <text x="747" y="240" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#F5D76E">Pay</text>
+
+  <!-- Chip -->
+  <circle cx="780" cy="100" r="26" fill="#0B6B35" stroke="#F5D76E" stroke-width="3"/>
+  <text x="780" y="105" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#F5D76E">PKR</text>
+
+  <!-- Shield -->
+  <path d="M160 145c0-7 32-22 40-26 8 4 40 19 40 26v40c0 22-22 38-40 46-18-8-40-24-40-46z" fill="#0B6B35" stroke="#D4AF37" stroke-width="2.5"/>
+  <path d="M180 175l10 10 20-22" fill="none" stroke="#F5D76E" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Payment badges (text only, not official logos) -->
+  <rect x="280" y="295" width="120" height="36" rx="18" fill="#111" stroke="#1FAF5B" stroke-width="2"/>
+  <text x="340" y="318" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1FAF5B">JazzCash Style</text>
+  <rect x="420" y="295" width="130" height="36" rx="18" fill="#111" stroke="#D4AF37" stroke-width="2"/>
+  <text x="485" y="318" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#D4AF37">Easypaisa Style</text>
+  <rect x="570" y="295" width="120" height="36" rx="18" fill="#111" stroke="#fff" stroke-width="1.5"/>
+  <text x="630" y="318" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff">Bank Transfer</text>
+
+  <text x="80" y="155" font-family="system-ui,sans-serif" font-size="36" font-weight="800" fill="url(#depGold)">RC777 Deposit Guide Pakistan</text>
+  <text x="80" y="205" font-family="system-ui,sans-serif" font-size="20" fill="#E8F5EC">Deposits, withdrawals, and wallet safety tips</text>
+  <text x="80" y="245" font-family="system-ui,sans-serif" font-size="16" fill="#A8D5B8">Local methods · Transaction checks · 18+ guidance</text>
+</svg>

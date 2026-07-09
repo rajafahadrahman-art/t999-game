@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="RC777 Login and Register">
+  <defs>
+    <linearGradient id="lbBg" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#062816"/>
+      <stop offset="55%" stop-color="#0A0A0A"/>
+      <stop offset="100%" stop-color="#0B3D22"/>
+    </linearGradient>
+    <linearGradient id="lbGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5D76E"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#lbBg)"/>
+  <circle cx="150" cy="100" r="70" fill="#1FAF5B" opacity="0.1"/>
+  <circle cx="1050" cy="320" r="90" fill="#D4AF37" opacity="0.08"/>
+
+  <!-- Login card panel -->
+  <rect x="820" y="70" width="280" height="280" rx="20" fill="#121212" stroke="#D4AF37" stroke-width="2.5"/>
+  <text x="960" y="115" text-anchor="middle" font-family="system-ui,sans-serif" font-size="20" font-weight="800" fill="#F5D76E">Account Access</text>
+  <rect x="850" y="140" width="220" height="36" rx="8" fill="#1A1A1A" stroke="#333"/>
+  <text x="865" y="163" font-family="system-ui,sans-serif" font-size="13" fill="#888">Username / Mobile</text>
+  <rect x="850" y="190" width="220" height="36" rx="8" fill="#1A1A1A" stroke="#333"/>
+  <text x="865" y="213" font-family="system-ui,sans-serif" font-size="13" fill="#888">Password</text>
+  <rect x="850" y="250" width="100" height="36" rx="10" fill="#0B6B35"/>
+  <text x="900" y="273" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff">Login</text>
+  <rect x="970" y="250" width="100" height="36" rx="10" fill="#D4AF37"/>
+  <text x="1020" y="273" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#0A0A0A">Register</text>
+
+  <!-- Phone small -->
+  <rect x="700" y="180" width="90" height="160" rx="16" fill="#111" stroke="#1FAF5B" stroke-width="2"/>
+  <rect x="712" y="198" width="66" height="110" rx="6" fill="#0B6B35"/>
+  <circle cx="745" cy="325" r="5" fill="#555"/>
+
+  <!-- Shield -->
+  <path d="M160 150c0-7 34-24 42-28 8 4 42 21 42 28v42c0 24-24 40-42 48-18-8-42-24-42-48z" fill="#0B6B35" stroke="#D4AF37" stroke-width="2.5"/>
+  <path d="M182 182l10 10 20-22" fill="none" stroke="#F5D76E" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Badges -->
+  <rect x="280" y="300" width="110" height="34" rx="17" fill="#111" stroke="#1FAF5B" stroke-width="2"/>
+  <text x="335" y="322" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1FAF5B">Secure Login</text>
+  <rect x="410" y="300" width="120" height="34" rx="17" fill="#111" stroke="#D4AF37" stroke-width="2"/>
+  <text x="470" y="322" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#D4AF37">New Register</text>
+
+  <text x="80" y="160" font-family="system-ui,sans-serif" font-size="42" font-weight="800" fill="url(#lbGold)">RC777 Login &amp; Register</text>
+  <text x="80" y="210" font-family="system-ui,sans-serif" font-size="20" fill="#E8F5EC">Access your RC777 Game account in Pakistan</text>
+  <text x="80" y="250" font-family="system-ui,sans-serif" font-size="16" fill="#A8D5B8">Dashboard · Wallet · Profile · Game lobby</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="RC777 Information and Support">
+  <defs>
+    <linearGradient id="legBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0A0A"/>
+      <stop offset="50%" stop-color="#0B2E1A"/>
+      <stop offset="100%" stop-color="#06140C"/>
+    </linearGradient>
+    <linearGradient id="legGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5D76E"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#legBg)"/>
+  <circle cx="1050" cy="60" r="80" fill="#D4AF37" opacity="0.07"/>
+  <circle cx="120" cy="280" r="70" fill="#1FAF5B" opacity="0.08"/>
+
+  <!-- Document shape -->
+  <rect x="880" y="50" width="180" height="220" rx="12" fill="#121212" stroke="#D4AF37" stroke-width="2.5"/>
+  <rect x="905" y="80" width="130" height="10" rx="5" fill="#0B6B35"/>
+  <rect x="905" y="110" width="130" height="8" rx="4" fill="#333"/>
+  <rect x="905" y="130" width="110" height="8" rx="4" fill="#333"/>
+  <rect x="905" y="150" width="120" height="8" rx="4" fill="#333"/>
+  <rect x="905" y="170" width="90" height="8" rx="4" fill="#333"/>
+  <rect x="905" y="200" width="130" height="36" rx="8" fill="#0B6B35"/>
+  <text x="970" y="223" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff">Support</text>
+
+  <!-- Shield -->
+  <path d="M780 90c0-6 28-20 35-23 7 3 35 17 35 23v36c0 20-20 34-35 40-15-6-35-20-35-40z" fill="#0B6B35" stroke="#F5D76E" stroke-width="2.5"/>
+  <path d="M798 115l8 8 16-18" fill="none" stroke="#F5D76E" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Phone -->
+  <rect x="700" y="140" width="70" height="125" rx="12" fill="#111" stroke="#1FAF5B" stroke-width="2"/>
+  <rect x="710" y="155" width="50" height="85" rx="5" fill="#0B6B35"/>
+
+  <text x="80" y="130" font-family="system-ui,sans-serif" font-size="36" font-weight="800" fill="url(#legGold)">RC777 Information &amp; Support</text>
+  <text x="80" y="180" font-family="system-ui,sans-serif" font-size="18" fill="#E8F5EC">Policies, guidance, and contact details for this website</text>
+  <text x="80" y="220" font-family="system-ui,sans-serif" font-size="15" fill="#A8D5B8">Informational pages · Clear notices · Pakistan-focused help</text>
+</svg>
